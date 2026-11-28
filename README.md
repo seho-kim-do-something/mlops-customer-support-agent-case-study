@@ -80,14 +80,14 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    A[Production AI Agent] --> B["Prometheus / Grafana: System Monitoring"]
-    A --> C["Langfuse: AI Monitoring and Evaluation"]
-    C --> D{"Low Quality Score?"}
+    A[Production AI Agent] --> B[Prometheus / Grafana: System Monitoring]
+    A --> C[Langfuse: AI Monitoring and Evaluation]
+    C --> D{Low Quality Score?}
     D -->|Yes| E[Human Review]
-    E -->|Confirmed failure| F[Add Correct Answer to Evaluation Dataset]
+    E --> F[Add Correct Answer to Evaluation Dataset]
     F --> G[Developer Improves Application]
-    G --> H["Jenkins + Ragas: Regression Test"]
-    H --> I{"Tests Passed?"}
+    G --> H[Jenkins + Ragas: Regression Test]
+    H --> I{Tests Passed?}
     I -->|Yes| J[Deploy Updated Application]
     I -->|No| G
     J --> A
