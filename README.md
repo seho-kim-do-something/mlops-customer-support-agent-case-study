@@ -3,7 +3,6 @@
 *Continuous Evaluation, Monitoring, and Improvement*
 
 **Author:** Seho Kim | **Language:** English | **Date:** November 28, 2026  
-**Email Address:** [Add valid email before submission]
 
 ## 1. Executive Summary
 
